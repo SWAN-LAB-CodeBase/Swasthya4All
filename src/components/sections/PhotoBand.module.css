@@ -1,0 +1,55 @@
+.band {
+  margin: 0;
+  padding-inline: var(--gutter);
+}
+
+.frame {
+  position: relative;
+  max-width: var(--width-content);
+  min-height: 30rem;
+  margin-inline: auto;
+  overflow: hidden;
+  isolation: isolate;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+.image {
+  object-fit: cover;
+  object-position: 68% center;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgb(6 17 43 / 0.88), rgb(6 17 43 / 0.52) 32%, transparent 70%);
+}
+
+.caption {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  bottom: clamp(1.5rem, 4vw, 3rem);
+  z-index: 1;
+  display: grid;
+  max-width: 46rem;
+  color: var(--ink-dark);
+}
+
+.kicker {
+  margin-bottom: var(--space-3);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--blue-300);
+}
+
+.line {
+  font-family: var(--font-display);
+  font-size: var(--text-3xl);
+  font-weight: 700;
+  letter-spacing: var(--tracking-display);
+  line-height: 1.02;
+  text-wrap: balance;
+}
