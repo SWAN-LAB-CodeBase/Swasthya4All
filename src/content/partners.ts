@@ -17,7 +17,7 @@ const knowledgePartner = { name: "Techno College of Engineering Agartala", logo:
 export const partnerGroups = [
   { title: "Host", members: [host] },
   { title: "Associates", members: associates },
-  { title: "Knowledge Partner", members: [knowledgePartner] },
+  { title: "Local Host Organization", members: [knowledgePartner] },
 ] as const;
 
 export const headerPartners = [host, ...associates, knowledgePartner] as const;
