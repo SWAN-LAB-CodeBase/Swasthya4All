@@ -21,7 +21,7 @@ export function WorkshopRegistration() {
           </p>
           {dates.status === "confirmed" && venue.status === "confirmed" && (
             <p className={styles.details}>
-              {formatDateRange(dates.value)} · {venue.value.city}
+              9:30 AM · {formatDateRange(dates.value)} · {venue.value.city}
             </p>
           )}
           {siteConfig.attendeeFormUrl && (
