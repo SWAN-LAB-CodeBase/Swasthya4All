@@ -9,6 +9,7 @@ export const navigation: readonly NavItem[] = [
 ];
 
 export const workshopNavigation: readonly NavItem[] = [
+  { href: "#attend", label: "Register" },
   { href: "#partners", label: "Partners" },
   { href: "#highlights", label: "Highlights" },
   ...navigation,

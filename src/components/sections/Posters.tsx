@@ -9,6 +9,16 @@ const POSTERS = [
     label: "Workshop announcement",
     src: "/opengraph-image",
     alt: "Swasthya4All announcement for the workshop on IoT and AI for rural and tribal healthcare, organized by SWAN Lab, IIT Kharagpur",
+    width: 1200,
+    height: 630,
+  },
+  {
+    key: "startup-pitch",
+    label: "Startup Pitch Competition",
+    src: "/images/startup-pitch-poster.png",
+    alt: "Startup Pitch Competition poster for 15–16 December 2026 at Nazrul Kalakshetra, Agartala. Open to all technology domains. Registration deadline is 8 December 2026.",
+    width: 1414,
+    height: 2000,
   },
 ] as const;
 
@@ -22,12 +32,12 @@ export function Posters() {
       <div className={styles.inner}>
         <SectionHeader
           id="posters-title"
-          eyebrow="Workshop announcement"
+          eyebrow="Event posters"
           title="Share Swasthya4All."
-          lede="Open the announcement full-size to share it."
+          lede="Open either poster full-size to read or share it."
         />
 
-        <ul className={styles.grid} aria-label="Workshop announcements">
+        <ul className={styles.grid} aria-label="Event posters">
           {POSTERS.map((p, i) => (
             <li
               key={p.key}
@@ -42,18 +52,21 @@ export function Posters() {
                 className={styles.frame}
                 aria-label={`${p.label} (opens full-size in a new tab)`}
               >
-                <Image
-                  src={p.src}
-                  alt={p.alt}
-                  width={1200}
-                  height={630}
-                  unoptimized
-                  sizes="(min-width: 48em) 32rem, 90vw"
-                  className={styles.image}
-                />
-                <span className={styles.frameLabel}>{p.label}</span>
-                <span className={styles.frameHint} aria-hidden="true">
-                  Open full-size →
+                <span className={styles.preview}>
+                  <Image
+                    src={p.src}
+                    alt={p.alt}
+                    width={p.width}
+                    height={p.height}
+                    unoptimized
+                    className={styles.image}
+                  />
+                </span>
+                <span className={styles.caption}>
+                  <span className={styles.frameLabel}>{p.label}</span>
+                  <span className={styles.frameHint} aria-hidden="true">
+                    Open full-size →
+                  </span>
                 </span>
               </a>
             </li>

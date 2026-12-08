@@ -3,6 +3,7 @@ import { workshopNavigation } from "@/content/navigation";
 import { siteConfig } from "@/lib/site-config";
 import { SiteHeader } from "@/components/header/SiteHeader";
 import { Hero } from "@/components/hero/Hero";
+import { WorkshopRegistration } from "@/components/sections/WorkshopRegistration";
 import { Overview } from "@/components/sections/Overview";
 import { Highlights } from "@/components/sections/Highlights";
 import { Partners } from "@/components/sections/Partners";
@@ -19,6 +20,7 @@ export default function Home() {
       <SiteHeader nav={workshopNavigation} />
       <main id="main" tabIndex={-1}>
         <Hero />
+        <WorkshopRegistration />
         <Partners />
         <Highlights />
         <Overview />
