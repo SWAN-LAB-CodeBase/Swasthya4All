@@ -7,7 +7,7 @@ const POSTERS = [
   {
     key: "a",
     label: "Workshop announcement",
-    src: "/opengraph-image",
+    src: "/images/workshop-announcement.png",
     alt: "Swasthya4All announcement for the workshop on IoT and AI for rural and tribal healthcare, organized by SWAN Lab, IIT Kharagpur",
     width: 1200,
     height: 630,
