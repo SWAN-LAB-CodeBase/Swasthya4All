@@ -2,8 +2,9 @@ import Image from "next/image";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { event } from "@/content/event";
 import { formatDateRange } from "@/lib/format";
-import { siteConfig } from "@/lib/site-config";
 import styles from "./WorkshopRegistration.module.css";
+
+const workshopFormUrl = "https://forms.gle/GeKEp6zHjThYmU9Z8";
 
 export function WorkshopRegistration() {
   const { dates, identity, venue } = event;
@@ -17,18 +18,16 @@ export function WorkshopRegistration() {
             Workshop registration
           </h2>
           <p className={styles.description}>
-            Use your phone camera to scan the code and register as a workshop participant.
+            Scan the QR code or open the form to register as a workshop participant.
           </p>
           {dates.status === "confirmed" && venue.status === "confirmed" && (
             <p className={styles.details}>
-              9:30 AM · {formatDateRange(dates.value)} · {venue.value.city}
+              9:30 AM · {formatDateRange(dates.value)} · {venue.value.address ?? venue.value.city}
             </p>
           )}
-          {siteConfig.attendeeFormUrl && (
-            <ButtonLink href={siteConfig.attendeeFormUrl} external variant="secondary">
-              Open the workshop registration form
-            </ButtonLink>
-          )}
+          <ButtonLink href={workshopFormUrl} external variant="secondary">
+            Open the workshop registration form
+          </ButtonLink>
         </div>
         <figure className={styles.scanPanel}>
           <Image

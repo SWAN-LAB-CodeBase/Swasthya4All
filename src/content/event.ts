@@ -37,9 +37,9 @@ export const event: EventConfig = {
   venue: {
     status: "confirmed",
     value: {
-      name: "Agartala",
+      name: "Nazrul Kalakshetra",
       city: "Agartala",
-      address: "Agartala, Tripura, India",
+      address: "Nazrul Kalakshetra, Agartala, Tripura",
     },
   },
 
